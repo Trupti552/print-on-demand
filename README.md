@@ -1,1 +1,1 @@
-# print-on-demand
+Ecommerce websites which provides an online platform for users to design and purchase customized products. It integrates functionalities for administrators, and end-users to manage, create, and order personalized T-shirt , Hoodie, Hand bag, Mobile cover , etc.
